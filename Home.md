@@ -1,11 +1,3 @@
-### Welcome to the FOnline-BraveNewWorld wiki! Your friendly tutor in the mohave wasteland!
-
-
+### <p align="center">Welcome to the FOnline-BraveNewWorld wiki! Your friendly tutor in the Mohave wasteland!</p>
 ***
-
-
-
-
-
-
-dsf
+### <p align="center">Table of Contents</p>
