@@ -1,3 +1,23 @@
-### <p align="center">Welcome to the FOnline-BraveNewWorld wiki! Your friendly tutor in the Mohave wasteland!</p>
+#### Welcome to the FOnline-BraveNewWorld wiki! Your friendly tutor in the Mohave wasteland!</p>
 ***
-### <p align="center">Table of Contents</p>
+##### Table of Contents  
+[1. New Features](#feaures)  
+[2. Changes list](#changelist)  
+[3. Bug Fixes](#bugfixes)  
+[4. Known bugs](#knownbugs)
+
+<a name="features"/>
+
+## 1. New Features
+
+<a name="changelist"/>
+
+## 2. Changes list
+
+<a name="bugfixes"/>
+
+## 3. Bug Fixes
+
+<a name="knownbugs"/>
+
+## 4. Known bugs
