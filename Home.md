@@ -3,8 +3,13 @@
 ##### Table of Contents  
 [1. New Features](#feaures)  
 [2. Changes list](#changelist)  
-[3. Bug Fixes](#bugfixes)  
-[4. Known bugs](#knownbugs)
+[3. Changes list](#changelist)  
+[4. Bug Fixes](#bugfixes)  
+[5. Known bugs](#knownbugs)
+
+<a name="features"/>
+
+## 1. New Features
 
 <a name="features"/>
 
