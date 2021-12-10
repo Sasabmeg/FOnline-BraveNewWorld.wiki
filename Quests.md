@@ -1,8 +1,7 @@
 Quests by location/faction:<br>
 <br>
 Arroyo: N/A<br>
-<br>
-<br>
+Broken Hills:<br>
 Brotherhood of Steel:<br>
 Boneyard (LA):<br>
 Den:<br>
@@ -16,8 +15,8 @@ Modoc:<br>
 NCR:<br>
 Necropolis:<br>
 New Reno:<br>
-Raiders: N/A
-Redding:
-San Francisco:
-Vault City:
-Vault 24:
+Raiders: N/A<br>
+Redding:<br>
+San Francisco:<br>
+Vault City:<br>
+Vault 24:<br>
