@@ -1,5 +1,6 @@
 Here is a list of available quests in **FOClassic: Brave New World**.<br>
-Note: <br>
+<br>
+Source list:<br>
 **RS2**  -> FOnline: Reloaded Season 2 published by the Reloaded team: https://forum.fonline-reloaded.net/index.php <br>
 **RS3**  -> FOClassic: Reloaded Season 3 (same link as above)<br>
 **2238** -> FOnline: 2238 developed by Rotators: https://fodev.net/forum <br>
