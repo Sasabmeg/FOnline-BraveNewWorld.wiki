@@ -1,6 +1,6 @@
 Welcome to the FOnline-BraveNewWorld wiki! Your friendly tutor in the Mohave wasteland!</p>
 ***
-##### Table of Contents  
+# Table of Contents  
 [1. New Features](#feaures)  
 [2. Changes list](#changelist)  
 [3. Changes list](#changelist)  
