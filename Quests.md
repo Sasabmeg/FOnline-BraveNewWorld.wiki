@@ -11,68 +11,57 @@ Quest variable/pip-boy data can be found at `\Server\text\engl\FOQUEST.MSG`<br>
 ## Broken Hills:<br>
 | Quest                     | Start       | Variable                         | Source  |
 | ------------------------- | ----------- | -------------------------------- | ------- |
-| Buy cigarettes for Buster | Buster      | 6111 / q_ncr_buster_smoke        | 2238/S2 |
-| Return Mira's debt        | Mira        | 6112 / ncr_mira_money            | 2238/S2 |
+| N/A                       | N/A         | XXXX / YYYY                      | N/A     |
 
 ## Brotherhood of Steel:<br>
 | Quest                     | Start       | Variable                         | Source  |
 | ------------------------- | ----------- | -------------------------------- | ------- |
-| Buy cigarettes for Buster | Buster      | 6111 / q_ncr_buster_smoke        | 2238/S2 |
-| Return Mira's debt        | Mira        | 6112 / ncr_mira_money            | 2238/S2 |
+| N/A                       | N/A         | XXXX / YYYY                      | N/A     |
 
 ## Boneyard (LA):<br>
 | Quest                     | Start       | Variable                         | Source  |
 | ------------------------- | ----------- | -------------------------------- | ------- |
-| Buy cigarettes for Buster | Buster      | 6111 / q_ncr_buster_smoke        | 2238/S2 |
-| Return Mira's debt        | Mira        | 6112 / ncr_mira_money            | 2238/S2 |
+| N/A                       | N/A         | XXXX / YYYY                      | N/A     |
 
 ## Den:<br>
 | Quest                     | Start       | Variable                         | Source  |
 | ------------------------- | ----------- | -------------------------------- | ------- |
-| Buy cigarettes for Buster | Buster      | 6111 / q_ncr_buster_smoke        | 2238/S2 |
-| Return Mira's debt        | Mira        | 6112 / ncr_mira_money            | 2238/S2 |
+| N/A                       | N/A         | XXXX / YYYY                      | N/A     |
 
 ## Enclave:<br>
 | Quest                     | Start       | Variable                         | Source  |
 | ------------------------- | ----------- | -------------------------------- | ------- |
-| Buy cigarettes for Buster | Buster      | 6111 / q_ncr_buster_smoke        | 2238/S2 |
-| Return Mira's debt        | Mira        | 6112 / ncr_mira_money            | 2238/S2 |
+| N/A                       | N/A         | XXXX / YYYY                      | N/A     |
 
 ## Gecko:<br>
 | Quest                     | Start       | Variable                         | Source  |
 | ------------------------- | ----------- | -------------------------------- | ------- |
-| Buy cigarettes for Buster | Buster      | 6111 / q_ncr_buster_smoke        | 2238/S2 |
-| Return Mira's debt        | Mira        | 6112 / ncr_mira_money            | 2238/S2 |
+| N/A                       | N/A         | XXXX / YYYY                      | N/A     |
 
 ## Hub:<br>
 | Quest                     | Start       | Variable                         | Source  |
 | ------------------------- | ----------- | -------------------------------- | ------- |
-| Buy cigarettes for Buster | Buster      | 6111 / q_ncr_buster_smoke        | 2238/S2 |
-| Return Mira's debt        | Mira        | 6112 / ncr_mira_money            | 2238/S2 |
+| N/A                       | N/A         | XXXX / YYYY                      | N/A     |
 
 ## Junktown:<br>
 | Quest                     | Start       | Variable                         | Source  |
 | ------------------------- | ----------- | -------------------------------- | ------- |
-| Buy cigarettes for Buster | Buster      | 6111 / q_ncr_buster_smoke        | 2238/S2 |
-| Return Mira's debt        | Mira        | 6112 / ncr_mira_money            | 2238/S2 |
+| N/A                       | N/A         | XXXX / YYYY                      | N/A     |
 
 ## Klamath:<br>
 | Quest                     | Start       | Variable                         | Source  |
 | ------------------------- | ----------- | -------------------------------- | ------- |
-| Buy cigarettes for Buster | Buster      | 6111 / q_ncr_buster_smoke        | 2238/S2 |
-| Return Mira's debt        | Mira        | 6112 / ncr_mira_money            | 2238/S2 |
+| N/A                       | N/A         | XXXX / YYYY                      | N/A     |
 
 ## Lander's Point:<br>
 | Quest                     | Start       | Variable                         | Source  |
 | ------------------------- | ----------- | -------------------------------- | ------- |
-| Buy cigarettes for Buster | Buster      | 6111 / q_ncr_buster_smoke        | 2238/S2 |
-| Return Mira's debt        | Mira        | 6112 / ncr_mira_money            | 2238/S2 |
+| N/A                       | N/A         | XXXX / YYYY                      | N/A     |
 
 ## Modoc:<br>
 | Quest                     | Start       | Variable                         | Source  |
 | ------------------------- | ----------- | -------------------------------- | ------- |
-| Buy cigarettes for Buster | Buster      | 6111 / q_ncr_buster_smoke        | 2238/S2 |
-| Return Mira's debt        | Mira        | 6112 / ncr_mira_money            | 2238/S2 |
+| N/A                       | N/A         | XXXX / YYYY                      | N/A     |
 
 ## NCR:<br>
 | Quest                     | Start       | Variable                         | Source  |
@@ -83,31 +72,26 @@ Quest variable/pip-boy data can be found at `\Server\text\engl\FOQUEST.MSG`<br>
 ## Necropolis:<br>
 | Quest                     | Start       | Variable                         | Source  |
 | ------------------------- | ----------- | -------------------------------- | ------- |
-| Buy cigarettes for Buster | Buster      | 6111 / q_ncr_buster_smoke        | 2238/S2 |
-| Return Mira's debt        | Mira        | 6112 / ncr_mira_money            | 2238/S2 |
+| N/A                       | N/A         | XXXX / YYYY                      | N/A     |
 
 ## New Reno:<br>
 | Quest                     | Start       | Variable                         | Source  |
 | ------------------------- | ----------- | -------------------------------- | ------- |
-| Buy cigarettes for Buster | Buster      | 6111 / q_ncr_buster_smoke        | 2238/S2 |
-| Return Mira's debt        | Mira        | 6112 / ncr_mira_money            | 2238/S2 |
+| N/A                       | N/A         | XXXX / YYYY                      | N/A     |
 
 ## Redding:<br>
 | Quest                     | Start       | Variable                         | Source  |
 | ------------------------- | ----------- | -------------------------------- | ------- |
-| Buy cigarettes for Buster | Buster      | 6111 / q_ncr_buster_smoke        | 2238/S2 |
-| Return Mira's debt        | Mira        | 6112 / ncr_mira_money            | 2238/S2 |
+| N/A                       | N/A         | XXXX / YYYY                      | N/A     |
 
 ## San Francisco:<br>
 | Quest                     | Start       | Variable                         | Source  |
 | ------------------------- | ----------- | -------------------------------- | ------- |
-| Buy cigarettes for Buster | Buster      | 6111 / q_ncr_buster_smoke        | 2238/S2 |
-| Return Mira's debt        | Mira        | 6112 / ncr_mira_money            | 2238/S2 |
+| N/A                       | N/A         | XXXX / YYYY                      | N/A     |
 
 ## Vault City:<br>
 | Quest                     | Start       | Variable                         | Source  |
 | ------------------------- | ----------- | -------------------------------- | ------- |
-| Buy cigarettes for Buster | Buster      | 6111 / q_ncr_buster_smoke        | 2238/S2 |
-| Return Mira's debt        | Mira        | 6112 / ncr_mira_money            | 2238/S2 |
+| N/A                       | N/A         | XXXX / YYYY                      | N/A     |
 
 ## Vault 24:<br>
