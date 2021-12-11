@@ -24,10 +24,10 @@ Quest variable/pip-boy data can be found at `\Server\text\engl\FOQUEST.MSG`<br>
 | Train Station Maintenance | CoC Member  | 7017 / q_coc_train               | 2238    |                  |
 | A Man's Job               | Hammilton   | 7019 / q_la_train_caesar         | 2238    |                  |
 | Montag's Water Pump       | Montag      | 7042 / q_la_waterpump            | 2238    |                  |
-| Dogs of LA                | Hendriks    | 7043 / q_la_dogs                 | 2238    |                  |
+| Dogs of LA                | Hendriks    | 7043 / q_la_dogs                 | 2238    | OK               |
 | Howitzer Shells           | Sergeant    | 7047 / q_la_howitzer             | 2238    |                  |
 | Industrial Park Message   | N/A         | 7102 / q_la_warehouse            | 2238    |                  |
-| Gun Runners Caravan       | Marshall    | 7112 / q_la_gunrunners_caravan   | 2238    |                  |
+| Gun Runners Caravan       | Marshall    | 7112 / q_la_gunrunners_caravan   | 2238    | OK               |
 
 ## Cathedral:<br>
 | Quest                     | Start       | Variable                         | Source  | Test             |
