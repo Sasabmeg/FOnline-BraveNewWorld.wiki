@@ -1,10 +1,9 @@
 Here is a list of available quests in **FOClassic: Brave New World**.<br>
 <br>
-Source list:<br>
 **RS2**  -> FOnline: Reloaded Season 2 developed by the Reloaded team: https://forum.fonline-reloaded.net/index.php <br>
 **RS3**  -> FOClassic: Reloaded Season 3 developed by the Reloaded team.<br>
 **2238** -> FOnline: 2238 developed by Rotators: https://fodev.net/forum <br>
-**BNW**  -> FOClassic: Brave New World developed by Sasabmeg/Slowhand, basically NEW QUESTS.<br>
+**BNW**  -> FOClassic: Brave New World developed by Sasabmeg/Slowhand, basically NEW or FIXED QUESTS.<br>
 <br>
 Quest variable/pip-boy data can be found at `\Server\text\engl\FOQUEST.MSG`<br>
 <br>
@@ -57,11 +56,13 @@ Quest variable/pip-boy data can be found at `\Server\text\engl\FOQUEST.MSG`<br>
 | Wasteland Band             | Mick           | q_hub_wasteland_band             | 2238    |                  |
 | Far Go Scout               | Spawn greeter  | 7032 / q_spawn_hub               | 2238    | OK               |
 | Iguana Pete's Missing Son  | Iguana Pete    | 7070 / q_iguana_pete_message     | 2238    |                  |
+| Water Merchant Contracts   | Water merchant | 7120 / q_hub_watertaxes          | 2238    |                  |
 
 ## Junktown:<br>
 | Quest                     | Start       | Variable                         | Source  | Test   | 
 | ------------------------- | ----------- | -------------------------------- | ------- | ------ |
 | The old trapper           | Scout       | 7004 / q_bunker_base             | 2238    | Bugged |
+| Optimize the power house  | Thomas      | 7122 / q_jt_power_house          | 2238    |        |
 
 ## Klamath:<br>
 | Quest                     | Start       | Variable                         | Source  | Test             |
@@ -104,9 +105,10 @@ Quest variable/pip-boy data can be found at `\Server\text\engl\FOQUEST.MSG`<br>
 | Rats in Mines             | Marge Le Barge | 6122 / q_redding_mcgrew_runner   | 2338    |                  |
 
 ## San Francisco:<br>
-| Quest                     | Start       | Variable                         | Source  | Test             |
-| ------------------------- | ----------- | -------------------------------- | ------- | ---------------- |
-| It came from the desert   |Doctor Wong  | 7021 / q_san_antlair             | 2238    |                  |
+| Quest                     | Start         | Variable                         | Source  | Test             |
+| ------------------------- | -----------   | -------------------------------- | ------- | ---------------- |
+| It came from the desert   |Doctor Wong    | 7021 / q_san_antlair             | 2238    |                  |
+| Radscorpion Subway        |SF Replication | 7116 / q_frisco_subway           | 2238    |                  |
 
 ## Vault City:<br>
 | Quest                     | Start         | Variable                         | Source  | Test             |
