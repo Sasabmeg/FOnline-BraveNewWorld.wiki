@@ -57,12 +57,14 @@ Quest variable/pip-boy data can be found at `\Server\text\engl\FOQUEST.MSG`<br>
 | Far Go Scout               | Spawn greeter  | 7032 / q_spawn_hub               | 2238    | OK               |
 | Iguana Pete's Missing Son  | Iguana Pete    | 7070 / q_iguana_pete_message     | 2238    |                  |
 | Water Merchant Contracts   | Water merchant | 7120 / q_hub_watertaxes          | 2238    |                  |
+| The Gun Runner Delivery    | Jacob          | 7128 / q_hub_gunrunner_supplies  | 2238    |                  |
 
 ## Junktown<br>
 | Quest                     | Start       | Variable                         | Source  | Test   | 
 | ------------------------- | ----------- | -------------------------------- | ------- | ------ |
 | The old trapper           | Scout       | 7004 / q_bunker_base             | 2238    | Bugged |
 | Optimize the power house  | Thomas      | 7122 / q_jt_power_house          | 2238    |        |
+| The inoperative Mr. Handy | Thomas      | 7124 / q_jt_power_house_handy    | 2238    |        |
 
 ## Klamath<br>
 | Quest                     | Start       | Variable                         | Source  | Test             |
@@ -81,12 +83,13 @@ Quest variable/pip-boy data can be found at `\Server\text\engl\FOQUEST.MSG`<br>
 | Kill the Rancher                | N/A         | N/A                              | N/A     |
 
 ## NCR<br>
-| Quest                       | Start       | Variable                         | Source  | Test             |
-| -------------------------   | ----------- | -------------------------------- | ------- | ---------------- |
-| Buy cigarettes for Buster   | Buster      | 6111 / q_ncr_buster_smoke        | 2238    |                  |
-| Return Mira's debt          | Mira        | 6112 / ncr_mira_money            | 2238    |                  |
-| The Rail Line Gang          | Feargus     | 7013 / q_ncr_rail_gang           | 2238    |                  |
-| Train Ambush - Rail Raiders | N/A         | 7097 / q_rail_raider_status      | 2238    | TODO: check how  |
+| Quest                       | Start        | Variable                         | Source  | Test             |
+| -------------------------   | ------------ | -------------------------------- | ------- | ---------------- |
+| Buy cigarettes for Buster   | Buster       | 6111 / q_ncr_buster_smoke        | 2238    |                  |
+| Return Mira's debt          | Mira         | 6112 / ncr_mira_money            | 2238    |                  |
+| The Rail Line Gang          | Feargus      | 7013 / q_ncr_rail_gang           | 2238    |                  |
+| Train Ambush - Rail Raiders | N/A          | 7097 / q_rail_raider_status      | 2238    | TODO: check how  |
+| A Brahmin Herdsman' Job     | Roger Westin | 7132 / q_ncr_westin_quest1       | 2238    |                  |
 
 ## Necropolis<br>
 | Quest                     | Start       | Variable                         | Source  | Test             |
