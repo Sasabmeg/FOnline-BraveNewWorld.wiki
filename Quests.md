@@ -11,6 +11,7 @@ Quest source: `\Server\text\engl\FOQUEST.MSG` and various dialog files.<br>
 | ----------- | ----------- |
 | Header      | Title       |
 | Paragraph   | Text        |
+
 Quests by location/faction:<br>
 <br>
 ## Broken Hills:<br>
