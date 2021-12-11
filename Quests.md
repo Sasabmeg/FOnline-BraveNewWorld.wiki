@@ -26,7 +26,7 @@ Quest variable/pip-boy data can be found at `\Server\text\engl\FOQUEST.MSG`<br>
 ## Den:<br>
 | Quest                     | Start       | Variable                         | Source  |
 | ------------------------- | ----------- | -------------------------------- | ------- |
-| N/A                       | N/A         | XXXX / YYYY                      | N/A     |
+| Join the raiders          | Metzger     | 6001 / q_raiders_induction       | 2238/S2 |
 
 ## Enclave:<br>
 | Quest                     | Start       | Variable                         | Source  |
