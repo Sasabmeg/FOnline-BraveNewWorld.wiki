@@ -7,17 +7,17 @@ Here is a list of available quests in **FOClassic: Brave New World**.<br>
 <br>
 Quest variable/pip-boy data can be found at `\Server\text\engl\FOQUEST.MSG`<br>
 <br>
-## Broken Hills:<br>
+## Broken Hills<br>
 | Quest                     | Start       | Variable                         | Source  |
 | ------------------------- | ----------- | -------------------------------- | ------- |
 | N/A                       | N/A         | XXXX / YYYY                      | N/A     |
 
-## Brotherhood of Steel:<br>
+## Brotherhood of Steel<br>
 | Quest                     | Start                 | Variable                         | Source  | Test             |
 | ------------------------- | -----------           | -------------------------------- | ------- | ---------------- |
 | Main BoS questline        | Various bunker guards | 7074 / q_bos_initiatequest_start | 2238    |                  |
 
-## Boneyard (LA):<br>
+## Boneyard (LA)<br>
 | Quest                     | Start       | Variable                         | Source  | Test             |
 | ------------------------- | ----------- | -------------------------------- | ------- | ---------------- |
 | Train Station Maintenance | CoC Member  | 7017 / q_coc_train               | 2238    |                  |
@@ -28,18 +28,18 @@ Quest variable/pip-boy data can be found at `\Server\text\engl\FOQUEST.MSG`<br>
 | Industrial Park Message   | N/A         | 7102 / q_la_warehouse            | 2238    |                  |
 | Gun Runners Caravan       | Marshall    | 7112 / q_la_gunrunners_caravan   | 2238    | OK               |
 
-## Cathedral:<br>
+## Cathedral<br>
 | Quest                     | Start       | Variable                         | Source  | Test             |
 | ------------------------- | ----------- | -------------------------------- | ------- | ---------------- |
 | Cathedral Cellar          | Patrick     | 7106 / q_cath_basement           | 2238    |                  |
 
-## Den:<br>
+## Den<br>
 | Quest                       | Start       | Variable                         | Source  | Test             |
 | --------------------------- | ----------- | -------------------------------- | ------- | ---------------- |
 | Join the raiders            | Metzger     | 6001 / q_raiders_induction       | 2238    |                  |
 | Repair Becky's gaming table | Becky       | 6200 / q_den_becky_table         | 2238    |                  |
 
-## Enclave:<br>
+## Enclave<br>
 | Quest                     | Start       | Variable                         | Source  |
 | ------------------------- | ----------- | -------------------------------- | ------- |
 | N/A                       | N/A         | XXXX / YYYY                      | N/A     |
@@ -49,7 +49,7 @@ Quest variable/pip-boy data can be found at `\Server\text\engl\FOQUEST.MSG`<br>
 | ------------------------- | ----------- | -------------------------------- | ------- |
 |           | N/A         | XXXX / YYYY                      | N/A     |
 
-## Hub:<br>
+## Hub<br>
 | Quest                      | Start          | Variable                         | Source  | Test             |
 | -------------------------  | -----------    | -------------------------------- | ------- | ---------------- |
 | Find Joseph the scavenger  | Woman, Oldtown | 7008 / q_hub_sadwife             | 2238    |                  |
@@ -58,29 +58,29 @@ Quest variable/pip-boy data can be found at `\Server\text\engl\FOQUEST.MSG`<br>
 | Iguana Pete's Missing Son  | Iguana Pete    | 7070 / q_iguana_pete_message     | 2238    |                  |
 | Water Merchant Contracts   | Water merchant | 7120 / q_hub_watertaxes          | 2238    |                  |
 
-## Junktown:<br>
+## Junktown<br>
 | Quest                     | Start       | Variable                         | Source  | Test   | 
 | ------------------------- | ----------- | -------------------------------- | ------- | ------ |
 | The old trapper           | Scout       | 7004 / q_bunker_base             | 2238    | Bugged |
 | Optimize the power house  | Thomas      | 7122 / q_jt_power_house          | 2238    |        |
 
-## Klamath:<br>
+## Klamath<br>
 | Quest                     | Start       | Variable                         | Source  | Test             |
 | ------------------------- | ----------- | -------------------------------- | ------- | ---------------- |
 | Stranded Rust             | Meloy       | 7036 / q_strandedrust            | 2238    |                  |
 
-## Lander's Point:<br>
+## Lander's Point<br>
 | Quest                     | Start       | Variable                         | Source  |
 | ------------------------- | ----------- | -------------------------------- | ------- |
 | N/A                       | N/A         | XXXX / YYYY                      | N/A     |
 
-## Modoc:<br>
+## Modoc<br>
 | Quest                           | Start       | Variable                         | Source  |
 | -------------------------       | ----------- | -------------------------------- | ------- |
 | Modoc's tannery supply shortage | Balthas     | 6121 / q_modoc_balthas_fetcher   | 2238    |
 | Kill the Rancher                | N/A         | N/A                              | N/A     |
 
-## NCR:<br>
+## NCR<br>
 | Quest                       | Start       | Variable                         | Source  | Test             |
 | -------------------------   | ----------- | -------------------------------- | ------- | ---------------- |
 | Buy cigarettes for Buster   | Buster      | 6111 / q_ncr_buster_smoke        | 2238    |                  |
@@ -88,31 +88,31 @@ Quest variable/pip-boy data can be found at `\Server\text\engl\FOQUEST.MSG`<br>
 | The Rail Line Gang          | Feargus     | 7013 / q_ncr_rail_gang           | 2238    |                  |
 | Train Ambush - Rail Raiders | N/A         | 7097 / q_rail_raider_status      | 2238    | TODO: check how  |
 
-## Necropolis:<br>
+## Necropolis<br>
 | Quest                     | Start       | Variable                         | Source  | Test             |
 | ------------------------- | ----------- | -------------------------------- | ------- | ---------------- |
 | Ghoul solidarity          | Elmer       | 7075 / q_necro_gecko             | 2238    |                  |
 
-## New Reno:<br>
+## New Reno<br>
 | Quest                     | Start       | Variable                         | Source  |
 | ------------------------- | ----------- | -------------------------------- | ------- |
 | N/A                       | N/A         | XXXX / YYYY                      | N/A     |
 
-## Redding:<br>
+## Redding<br>
 | Quest                     | Start          | Variable                         | Source  | Test             |
 | ------------------------- | -------------- | -------------------------------- | ------- | ---------------- |
 | Redding's Jet supply      | Dan McGrew     | 6122 / q_redding_mcgrew_runner   | 2338    |                  |
 | Rats in Mines             | Marge Le Barge | 6122 / q_redding_mcgrew_runner   | 2338    |                  |
 
-## San Francisco:<br>
+## San Francisco<br>
 | Quest                     | Start         | Variable                         | Source  | Test             |
 | ------------------------- | -----------   | -------------------------------- | ------- | ---------------- |
 | It came from the desert   |Doctor Wong    | 7021 / q_san_antlair             | 2238    |                  |
 | Radscorpion Subway        |SF Replication | 7116 / q_frisco_subway           | 2238    |                  |
 
-## Vault City:<br>
+## Vault City<br>
 | Quest                     | Start         | Variable                         | Source  | Test             |
 | ------------------------- | -----------   | -------------------------------- | ------- | ---------------- |
 | Medical Investigation     | Doctor Andrew | 7018 / q_vc_train_doc            | 2238    |                  |
 
-## Vault 24:<br>
+## Vault 24<br>
