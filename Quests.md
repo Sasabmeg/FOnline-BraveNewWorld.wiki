@@ -1,8 +1,8 @@
 Here is a list of available quests in **FOClassic: Brave New World**.<br>
 <br>
 Source list:<br>
-**RS2**  -> FOnline: Reloaded Season 2 published by the Reloaded team: https://forum.fonline-reloaded.net/index.php <br>
-**RS3**  -> FOClassic: Reloaded Season 3 (same link as above)<br>
+**RS2**  -> FOnline: Reloaded Season 2 developed by the Reloaded team: https://forum.fonline-reloaded.net/index.php <br>
+**RS3**  -> FOClassic: Reloaded Season 3 developed by the Reloaded team.<br>
 **2238** -> FOnline: 2238 developed by Rotators: https://fodev.net/forum <br>
 **BNW**  -> FOClassic: Brave New World developed by Sasabmeg/Slowhand, basically NEW QUESTS.<br>
 <br>
@@ -14,15 +14,18 @@ Quest variable/pip-boy data can be found at `\Server\text\engl\FOQUEST.MSG`<br>
 | N/A                       | N/A         | XXXX / YYYY                      | N/A     |
 
 ## Brotherhood of Steel:<br>
-| Quest                     | Start       | Variable                         | Source  |
-| ------------------------- | ----------- | -------------------------------- | ------- |
-| N/A                       | N/A         | XXXX / YYYY                      | N/A     |
+| Quest                     | Start                 | Variable                         | Source  | Test             |
+| ------------------------- | -----------           | -------------------------------- | ------- | ---------------- |
+| Main BoS questline        | Various bunker guards | 7074 / q_bos_initiatequest_start | 2238    |                  |
 
 ## Boneyard (LA):<br>
 | Quest                     | Start       | Variable                         | Source  | Test             |
 | ------------------------- | ----------- | -------------------------------- | ------- | ---------------- |
 | Train Station Maintenance | CoC Member  | 7017 / q_coc_train               | 2238    |                  |
 | A Man's Job               | Hammilton   | 7019 / q_la_train_caesar         | 2238    |                  |
+| Montag's Water Pump       | Montag      | 7042 / q_la_waterpump            | 2238    |                  |
+| Dogs of LA                | Hendriks    | 7043 / q_la_dogs                 | 2238    |                  |
+| Howitzer Shells           | Sergeant    | 7047 / q_la_howitzer             | 2238    |                  |
 
 ## Den:<br>
 | Quest                       | Start       | Variable                         | Source  | Test             |
@@ -38,13 +41,15 @@ Quest variable/pip-boy data can be found at `\Server\text\engl\FOQUEST.MSG`<br>
 ## Gecko:<br>
 | Quest                     | Start       | Variable                         | Source  |
 | ------------------------- | ----------- | -------------------------------- | ------- |
-| N/A                       | N/A         | XXXX / YYYY                      | N/A     |
+|           | N/A         | XXXX / YYYY                      | N/A     |
 
 ## Hub:<br>
 | Quest                      | Start          | Variable                         | Source  | Test             |
 | -------------------------  | -----------    | -------------------------------- | ------- | ---------------- |
 | Find Joseph the scavenger  | Woman, Oldtown | 7008 / q_hub_sadwife             | 2238    |                  |
 | Wasteland Band             | Mick           | q_hub_wasteland_band             | 2238    |                  |
+| Far Go Scout               | Spawn greeter  | 7032 / q_spawn_hub               | 2238    | OK               |
+| Iguana Pete's Missing Son  | Iguana Pete    | 7070 / q_iguana_pete_message     | 2238    |                  |
 
 ## Junktown:<br>
 | Quest                     | Start       | Variable                         | Source  | Test   | 
@@ -52,9 +57,9 @@ Quest variable/pip-boy data can be found at `\Server\text\engl\FOQUEST.MSG`<br>
 | The old trapper           | Scout       | 7004 / q_bunker_base             | 2238    | Bugged |
 
 ## Klamath:<br>
-| Quest                     | Start       | Variable                         | Source  |
-| ------------------------- | ----------- | -------------------------------- | ------- |
-| N/A                       | N/A         | XXXX / YYYY                      | N/A     |
+| Quest                     | Start       | Variable                         | Source  | Test             |
+| ------------------------- | ----------- | -------------------------------- | ------- | ---------------- |
+| Stranded Rust             | Meloy       | 7036 / q_strandedrust            | 2238    |                  |
 
 ## Lander's Point:<br>
 | Quest                     | Start       | Variable                         | Source  |
@@ -65,6 +70,7 @@ Quest variable/pip-boy data can be found at `\Server\text\engl\FOQUEST.MSG`<br>
 | Quest                           | Start       | Variable                         | Source  |
 | -------------------------       | ----------- | -------------------------------- | ------- |
 | Modoc's tannery supply shortage | Balthas     | 6121 / q_modoc_balthas_fetcher   | 2238    |
+| Kill the Rancher                | N/A         | N/A                              | N/A     |
 
 ## NCR:<br>
 | Quest                     | Start       | Variable                         | Source  | Test             |
@@ -74,9 +80,9 @@ Quest variable/pip-boy data can be found at `\Server\text\engl\FOQUEST.MSG`<br>
 | The Rail Line Gang        | Feargus     | 7013 / q_ncr_rail_gang           | 2238    |                  |
 
 ## Necropolis:<br>
-| Quest                     | Start       | Variable                         | Source  |
-| ------------------------- | ----------- | -------------------------------- | ------- |
-| N/A                       | N/A         | XXXX / YYYY                      | N/A     |
+| Quest                     | Start       | Variable                         | Source  | Test             |
+| ------------------------- | ----------- | -------------------------------- | ------- | ---------------- |
+| Ghoul solidarity          | Elmer       | 7075 / q_necro_gecko             | 2238    |                  |
 
 ## New Reno:<br>
 | Quest                     | Start       | Variable                         | Source  |
