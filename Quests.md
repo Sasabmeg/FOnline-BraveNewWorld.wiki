@@ -1,6 +1,6 @@
 Quests by location/faction:<br>
 <br>
-Arroyo: N/A<br>
+# Arroyo: N/A<br>
 Broken Hills:<br>
 Brotherhood of Steel:<br>
 Boneyard (LA):<br>
