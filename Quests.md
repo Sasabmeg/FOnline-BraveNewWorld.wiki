@@ -26,6 +26,13 @@ Quest variable/pip-boy data can be found at `\Server\text\engl\FOQUEST.MSG`<br>
 | Montag's Water Pump       | Montag      | 7042 / q_la_waterpump            | 2238    |                  |
 | Dogs of LA                | Hendriks    | 7043 / q_la_dogs                 | 2238    |                  |
 | Howitzer Shells           | Sergeant    | 7047 / q_la_howitzer             | 2238    |                  |
+| Industrial Park Message   | N/A         | 7102 / q_la_warehouse            | 2238    |                  |
+| Gun Runners Caravan       | Marshall    | 7112 / q_la_gunrunners_caravan   | 2238    |                  |
+
+## Cathedral:<br>
+| Quest                     | Start       | Variable                         | Source  | Test             |
+| ------------------------- | ----------- | -------------------------------- | ------- | ---------------- |
+| Cathedral Cellar          | Patrick     | 7106 / q_cath_basement           | 2238    |                  |
 
 ## Den:<br>
 | Quest                       | Start       | Variable                         | Source  | Test             |
@@ -73,11 +80,12 @@ Quest variable/pip-boy data can be found at `\Server\text\engl\FOQUEST.MSG`<br>
 | Kill the Rancher                | N/A         | N/A                              | N/A     |
 
 ## NCR:<br>
-| Quest                     | Start       | Variable                         | Source  | Test             |
-| ------------------------- | ----------- | -------------------------------- | ------- | ---------------- |
-| Buy cigarettes for Buster | Buster      | 6111 / q_ncr_buster_smoke        | 2238    |                  |
-| Return Mira's debt        | Mira        | 6112 / ncr_mira_money            | 2238    |                  |
-| The Rail Line Gang        | Feargus     | 7013 / q_ncr_rail_gang           | 2238    |                  |
+| Quest                       | Start       | Variable                         | Source  | Test             |
+| -------------------------   | ----------- | -------------------------------- | ------- | ---------------- |
+| Buy cigarettes for Buster   | Buster      | 6111 / q_ncr_buster_smoke        | 2238    |                  |
+| Return Mira's debt          | Mira        | 6112 / ncr_mira_money            | 2238    |                  |
+| The Rail Line Gang          | Feargus     | 7013 / q_ncr_rail_gang           | 2238    |                  |
+| Train Ambush - Rail Raiders | N/A         | 7097 / q_rail_raider_status      | 2238    | TODO: check how  |
 
 ## Necropolis:<br>
 | Quest                     | Start       | Variable                         | Source  | Test             |
