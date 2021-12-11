@@ -1,9 +1,9 @@
 Here is a list of available quests in FOClassic: Brave New World.
 Note: <br>
-RS2 -> FOnline: Reloaded Season 2 published by the Reloaded team: https://forum.fonline-reloaded.net/index.php
-2238 -> FOnline: 2238 developed by Rotators: https://fodev.net/forum
-Quest source: \Server\text\engl\FOQUEST.MSG
-
+RS2 -> FOnline: Reloaded Season 2 published by the Reloaded team: https://forum.fonline-reloaded.net/index.php <br>
+2238 -> FOnline: 2238 developed by Rotators: https://fodev.net/forum <br>
+Quest source: \Server\text\engl\FOQUEST.MSG <br>
+<br>
 Quests by location/faction:<br>
 <br>
 ## Arroyo: N/A<br>
