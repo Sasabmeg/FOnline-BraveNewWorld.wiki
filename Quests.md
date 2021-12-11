@@ -21,7 +21,7 @@ Quests by location/faction:<br>
 ## Lander's Point:<br>
 ## Modoc:<br>
 ## NCR:<br>
-* **Buy cigarettes for Buster** (NCR: Buster, 2238/S2)<br>
+* **Buy cigarettes for Buster** `Start: NCR: Buster, Source: 2238/S2`<br>
 Return Mira's debt (2238/S2)<br>
 ## Necropolis:<br>
 ## New Reno:<br>
