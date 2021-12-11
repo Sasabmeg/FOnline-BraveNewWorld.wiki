@@ -1,12 +1,14 @@
-Here is a list of available quests in FOClassic: Brave New World.
+Here is a list of available quests in FOClassic: Brave New World.<br>
 Note: <br>
-RS2 -> FOnline: Reloaded Season 2 published by the Reloaded team: https://forum.fonline-reloaded.net/index.php <br>
+RS2  -> FOnline: Reloaded Season 2 published by the Reloaded team: https://forum.fonline-reloaded.net/index.php <br>
+RS3  -> FOClassic: Reloaded Season 3 (same link as above)<br>
 2238 -> FOnline: 2238 developed by Rotators: https://fodev.net/forum <br>
-Quest source: \Server\text\engl\FOQUEST.MSG <br>
+BNW  -> FOClassic: Brave New World developed by Sasabmeg/Slowhand, basically NEW QUESTS.<br>
+<br>
+Quest source: `\Server\text\engl\FOQUEST.MSG` and various dialog files.<br>
 <br>
 Quests by location/faction:<br>
 <br>
-## Arroyo: N/A<br>
 ## Broken Hills:<br>
 ## Brotherhood of Steel:<br>
 ## Boneyard (LA):<br>
@@ -19,6 +21,8 @@ Quests by location/faction:<br>
 ## Lander's Point:<br>
 ## Modoc:<br>
 ## NCR:<br>
+Buy cigarettes for Buster [NCR->Buster] (2238/S2)<br>
+Return Mira's debt (2238/S2)<br>
 ## Necropolis:<br>
 ## New Reno:<br>
 ## Raiders: N/A<br>
