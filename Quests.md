@@ -7,6 +7,10 @@ BNW  -> FOClassic: Brave New World developed by Sasabmeg/Slowhand, basically NEW
 <br>
 Quest source: `\Server\text\engl\FOQUEST.MSG` and various dialog files.<br>
 <br>
+| Syntax      | Description |
+| ----------- | ----------- |
+| Header      | Title       |
+| Paragraph   | Text        |
 Quests by location/faction:<br>
 <br>
 ## Broken Hills:<br>
