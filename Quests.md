@@ -26,6 +26,11 @@ Quests by location/faction:<br>
 ## Lander's Point:<br>
 ## Modoc:<br>
 ## NCR:<br>
+| Quest       | Start       | Variable                  | Source      |
+| ----------- | ----------- | ------------------------- | ----------- |
+| Buy cigarettes for Buster| NCR: Buster | 6111 / q_ncr_buster_smoke | 2238/S2 |
+| Paragraph   | Text        |
+
 * **Buy cigarettes for Buster** `Start: NCR: Buster, Var: 6111 / q_ncr_buster_smoke, Source: 2238/S2`<br>
 Return Mira's debt (2238/S2)<br>
 ## Necropolis:<br>
