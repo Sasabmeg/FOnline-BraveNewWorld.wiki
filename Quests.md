@@ -74,10 +74,10 @@ Quest variable/pip-boy data can be found at `\Server\text\engl\FOQUEST.MSG`<br>
 | Stranded Rust             | Meloy       | 7036 / q_strandedrust            | 2238    |                  |
 
 ## Lander's Point (tutorial starting zone)<br>
-| Quest                       | Start        | Variable                          | Source  | Test             |
-| -------------------------   | ------------ | --------------------------------  | ------- | ---------------- |
-| To join a gang              | Cpt. Stone   | 11801 / noob_camp_alecquest       | RS3     |                  |
-| To tame a beast             | Cpt. Stone   | 11802 / noob_camp_breederquest    | RS3     |                  |
+|    | Quest                       | Start        | Variable                          | Source  | Test             |
+| 1  | -------------------------   | ------------ | --------------------------------  | ------- | ---------------- |
+| 2  | To join a gang              | Cpt. Stone   | 11801 / noob_camp_alecquest       | RS3     |                  |
+| 2  | To tame a beast             | Cpt. Stone   | 11802 / noob_camp_breederquest    | RS3     |                  |
 | Man's best friend           | Cpt. Stone   | 11803 / noob_camp_robodog         | RS3     |                  |
 | If Ed had a hammer...       | Cpt. Stone   | 11804 / noob_camp_edquest         | RS3     |                  |
 | Saving Jessica              | Guard        | 11805 / noob_camp_jessica         | RS3     |                  |
