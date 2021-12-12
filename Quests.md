@@ -73,7 +73,7 @@ Quest variable/pip-boy data can be found at `\Server\text\engl\FOQUEST.MSG`<br>
 | ------------------------- | ----------- | -------------------------------- | ------- | ---------------- |
 | Stranded Rust             | Meloy       | 7036 / q_strandedrust            | 2238    |                  |
 
-## Lander's Point<br>
+## Lander's Point (tutorial starting zone)<br>
 | Quest                     | Start       | Variable                         | Source  |
 | ------------------------- | ----------- | -------------------------------- | ------- |
 | N/A                       | N/A         | XXXX / YYYY                      | N/A     |
