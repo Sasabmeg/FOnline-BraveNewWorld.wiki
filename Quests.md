@@ -143,6 +143,6 @@ Quest variable/pip-boy data can be found at `\Server\text\engl\FOQUEST.MSG`<br>
 | Medical Investigation     | Doctor Andrew | 7018 / q_vc_train_doc            | 2238    |                  |
 
 ## Other<br>
-| Quest                     | Start         | Variable                         | Source  | Test             |
-| ------------------------- | -----------   | -------------------------------- | ------- | ---------------- |
-| A Tent in the Wasteland   | Doctor Andrew | 7322 / q_first_tent              | 2238    |                  |
+| Quest                     | Start                     | Variable                         | Source  | Test             |
+| ------------------------- | -----------               | -------------------------------- | ------- | ---------------- |
+| A Tent in the Wasteland   | Quest Zone on World Map   | 7322 / q_first_tent              | 2238    |                  |
