@@ -93,8 +93,8 @@ Quest variable/pip-boy data can be found at `\Server\text\engl\FOQUEST.MSG`<br>
 | Ancestral knowledge         | Cpt. Stone   | 11815 / noob_camp_hunter          | RS3     |                  |
 | Encampment plague           | Cpt. Stone   | 11816 / noob_camp_plague          | RS3     |                  |
 | Golden Gecko Pelts          | Cpt. Stone   | 11818 / noob_camp_armorer         | RS3     |                  |
-| A bottle cap saved          | Cpt. Stone   | 11819 / noob_camp_resource_trader | RS3     |                  |
-| Man against Machine         | Mr. Handy    | 11820 / noob_camp_mrhandy         | RS3     |                  |
+| A bottle cap saved          | Cpt. Stone   | 11819 / noob_camp_resource_trader | BNW     |                  |
+| Man against Machine         | Mr. Handy    | 11820 / noob_camp_mrhandy         | BNW     |                  |
 | Caravan Packing Job         | Cpt. Stone   | 11821 / job_lp_caravan_box        | RS3     |                  |
 
 ## Modoc<br>
