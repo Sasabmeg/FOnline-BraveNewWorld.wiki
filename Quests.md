@@ -27,6 +27,7 @@ Quest variable/pip-boy data can be found at `\Server\text\engl\FOQUEST.MSG`<br>
 | Howitzer Shells           | Sergeant    | 7047 / q_la_howitzer             | 2238    |                  |
 | Industrial Park Message   | N/A         | 7102 / q_la_warehouse            | 2238    |                  |
 | Gun Runners Caravan       | Marshall    | 7112 / q_la_gunrunners_caravan   | 2238    | OK               |
+| Gun Runners Courier       | Marshall    | 7147 / q_la_gunr_courier         | 2238    |                  |
 
 ## Cathedral<br>
 | Quest                     | Start       | Variable                         | Source  | Test             |
@@ -60,11 +61,12 @@ Quest variable/pip-boy data can be found at `\Server\text\engl\FOQUEST.MSG`<br>
 | The Gun Runner Delivery    | Jacob          | 7128 / q_hub_gunrunner_supplies  | 2238    |                  |
 
 ## Junktown<br>
-| Quest                     | Start       | Variable                         | Source  | Test   | 
-| ------------------------- | ----------- | -------------------------------- | ------- | ------ |
-| The old trapper           | Scout       | 7004 / q_bunker_base             | 2238    | Bugged |
-| Optimize the power house  | Thomas      | 7122 / q_jt_power_house          | 2238    |        |
-| The inoperative Mr. Handy | Thomas      | 7124 / q_jt_power_house_handy    | 2238    |        |
+| Quest                     | Start        | Variable                         | Source  | Test   | 
+| ------------------------- | ------------ | -------------------------------- | ------- | ------ |
+| The old trapper           | Scout        | 7004 / q_bunker_base             | 2238    | Bugged |
+| Optimize the power house  | Thomas       | 7122 / q_jt_power_house          | 2238    |        |
+| The inoperative Mr. Handy | Thomas       | 7124 / q_jt_power_house_handy    | 2238    |        |
+| Radscorpion Eggs          | Doc Larrikin | 7139 / q_jt_sneakeater           | 2238    |        |
 
 ## Klamath<br>
 | Quest                     | Start       | Variable                         | Source  | Test             |
@@ -89,7 +91,9 @@ Quest variable/pip-boy data can be found at `\Server\text\engl\FOQUEST.MSG`<br>
 | Return Mira's debt          | Mira         | 6112 / ncr_mira_money            | 2238    |                  |
 | The Rail Line Gang          | Feargus      | 7013 / q_ncr_rail_gang           | 2238    |                  |
 | Train Ambush - Rail Raiders | N/A          | 7097 / q_rail_raider_status      | 2238    | TODO: check how  |
-| A Brahmin Herdsman' Job     | Roger Westin | 7132 / q_ncr_westin_quest1       | 2238    |                  |
+| A Brahmin Herdsman' Job     | Roger Westin | 7132 / q_ncr_westin_quest1       | 2238    | Not finished?    |
+| Holodisk for Thomas Moore   | Roger Westin | 7135 / q_ncr_westin_quest2       | 2238    | Not finished?    |
+| Brahmin Run                 | Martin       | 7311 / q_brahmin_run             | 2238    | Not finished?    |
 
 ## Necropolis<br>
 | Quest                     | Start       | Variable                         | Source  | Test             |
@@ -97,9 +101,10 @@ Quest variable/pip-boy data can be found at `\Server\text\engl\FOQUEST.MSG`<br>
 | Ghoul solidarity          | Elmer       | 7075 / q_necro_gecko             | 2238    |                  |
 
 ## New Reno<br>
-| Quest                     | Start       | Variable                         | Source  |
-| ------------------------- | ----------- | -------------------------------- | ------- |
-| N/A                       | N/A         | XXXX / YYYY                      | N/A     |
+| Quest                       | Start        | Variable                         | Source  | Test             |
+| -------------------------   | ------------ | -------------------------------- | ------- | ---------------- |
+| Corsican Bros, Disappear    | Marti        | 7300 / q_nr_corsican_initiate    | 2238    | Not finished?    |
+| Join the Corsican Brothers  | Marti        | 7301 / q_nr_corsican_tattoo      | 2238    | Not finished?    |
 
 ## Redding<br>
 | Quest                     | Start          | Variable                         | Source  | Test             |
@@ -118,4 +123,7 @@ Quest variable/pip-boy data can be found at `\Server\text\engl\FOQUEST.MSG`<br>
 | ------------------------- | -----------   | -------------------------------- | ------- | ---------------- |
 | Medical Investigation     | Doctor Andrew | 7018 / q_vc_train_doc            | 2238    |                  |
 
-## Vault 24<br>
+## Other<br>
+| Quest                     | Start         | Variable                         | Source  | Test             |
+| ------------------------- | -----------   | -------------------------------- | ------- | ---------------- |
+| A Tent in the Wasteland   | Doctor Andrew | 7322 / q_first_tent              | 2238    |                  |
