@@ -74,9 +74,28 @@ Quest variable/pip-boy data can be found at `\Server\text\engl\FOQUEST.MSG`<br>
 | Stranded Rust             | Meloy       | 7036 / q_strandedrust            | 2238    |                  |
 
 ## Lander's Point (tutorial starting zone)<br>
-| Quest                     | Start       | Variable                         | Source  |
-| ------------------------- | ----------- | -------------------------------- | ------- |
-| N/A                       | N/A         | XXXX / YYYY                      | N/A     |
+| Quest                       | Start        | Variable                          | Source  | Test             |
+| -------------------------   | ------------ | --------------------------------  | ------- | ---------------- |
+| To join a gang              | Cpt. Stone   | 11801 / noob_camp_alecquest       | RS3     |                  |
+| To tame a beast             | Cpt. Stone   | 11802 / noob_camp_breederquest    | RS3     |                  |
+| Man's best friend           | Cpt. Stone   | 11803 / noob_camp_robodog         | RS3     |                  |
+| If Ed had a hammer...       | Cpt. Stone   | 11804 / noob_camp_edquest         | RS3     |                  |
+| Saving Jessica              | Guard        | 11805 / noob_camp_jessica         | RS3     |                  |
+| Looney Tunes                | Jimmy        | 11806 / noob_camp_jimmy           | RS3     |                  |
+| One apple a day             | The kid      | 11807 / noob_camp_kid             | RS3     |                  |
+| Knife for Albert            | Cpt. Stone   | 11808 / noob_camp_knife           | RS3     |                  |
+| Love or something like it   | Lawrence     | 11809 / noob_camp_lawrence        | RS3     |                  |
+| Gecko Skinning              | Old Trapper  | 11810 / noob_camp_trappert        | RS3     |                  |
+| Spiritual aggriculture      | Rebecca      | 11811 / noob_camp_rebec           | RS3     |                  |
+| Hatchets for Simon          | Simon        | 11812 / noob_camp_simon           | RS3     |                  |
+| Responsible drinking        | Stanley      | 11813 / noob_camp_stanley         | RS3     |                  |
+| Ammo for Thunder Jo         | Cpt. Stone   | 11814 / noob_camp_thunderjo       | RS3     |                  |
+| Ancestral knowledge         | Cpt. Stone   | 11815 / noob_camp_hunter          | RS3     |                  |
+| Encampment plague           | Cpt. Stone   | 11816 / noob_camp_plague          | RS3     |                  |
+| Golden Gecko Pelts          | Cpt. Stone   | 11818 / noob_camp_armorer         | RS3     |                  |
+| A bottle cap saved          | Cpt. Stone   | 11819 / noob_camp_resource_trader | RS3     |                  |
+| Man against Machine         | Mr. Handy    | 11820 / noob_camp_mrhandy         | RS3     |                  |
+| Caravan Packing Job         | Cpt. Stone   | 11821 / job_lp_caravan_box        | RS3     |                  |
 
 ## Modoc<br>
 | Quest                           | Start       | Variable                         | Source  |
