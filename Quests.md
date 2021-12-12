@@ -8,9 +8,9 @@ Here is a list of available quests in **FOClassic: Brave New World**.<br>
 Quest variable/pip-boy data can be found at `\Server\text\engl\FOQUEST.MSG`<br>
 <br>
 ## Broken Hills<br>
-| Quest                     | Start       | Variable                         | Source  |
-| ------------------------- | ----------- | -------------------------------- | ------- |
-| N/A                       | N/A         | XXXX / YYYY                      | N/A     |
+| NR | Quest                     | Start       | Variable                         | Source  |
+| -- | ------------------------- | ----------- | -------------------------------- | ------- |
+| 0  | N/A                       | N/A         | XXXX / YYYY                      | N/A     |
 
 ## Brotherhood of Steel<br>
 | Quest                     | Start                 | Variable                         | Source  | Test             |
