@@ -32,8 +32,13 @@
 
 ## Pulling fresh version from dev
 
-- Next is try 'git pull', by default this should say 'Already up to date', but once there are new changes, it should download them and add them to your version.
-- Most stuff that is user local settings should be ignored by git, in case some files are not, don't be alarmed that you have changes as a tester, you can just discard them before new pulls. Unless of course you made changes on purpose and want to commit them, or make a pull request later. But for testing only pulling fresh is required.
+- Pulling fresh versions via git commands from git bash:
+   - Next is try 'git pull', by default this should say 'Already up to date', but once there are new changes, it should download them and add them to your version.
+   - Most stuff that is user local settings should be ignored by git, in case some files are not, don't be alarmed that you have changes as a tester, you can just discard them before new pulls. Unless of course you made changes on purpose and want to commit them, or make a pull request later. But for testing only pulling fresh is required.
+- Pulling fresh versions and overlooking changes via SourceTree:
+   - You should add the repo in SourceTree on the top tab '+' icon: 
+![image](https://user-images.githubusercontent.com/12457978/231443990-eb7f1d5b-aeb4-4611-9bb3-cb4256190c3a.png)
+
 
 ## Starting the server and client
 
