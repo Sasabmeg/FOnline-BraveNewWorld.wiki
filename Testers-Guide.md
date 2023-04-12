@@ -47,7 +47,7 @@
 
 ## Starting the server and client
 
-- This should be covered on fodev.net in the Basic Tutorials by me at https://fodev.net/forum/index.php/topic,29789.msg260841.html#msg260841 , but what you need to do is skill the download part as this was covered with instructions above, just start the server, wait for it to finish starting, then run client, make new character and start testing. You might need to allow the server in the Windows Firewall/Defender when it pops up.
+- https://fodev.net/forum/index.php/topic,29789.msg260841.html#msg260841 should cover this, but what you need to do essentially is skip the download part as this was covered with instructions above, just start the server, wait for it to finish starting, then run client, make new character and start testing. You might need to allow the server in the Windows Firewall/Defender when it pops up.
 
 ## Make GitHub account to be able to comment to issues or start new ones
 
