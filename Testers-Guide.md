@@ -1,9 +1,9 @@
 # FOClassic, GIT and YOU - How to test fresh versions using git
 
-### Warning
-### Installing Git / SourceTree
-### Setting up git repo
-### Pulling fresh version from dev
+- Warning
+- Installing Git / SourceTree
+- Setting up git repo
+- Pulling fresh version from dev
 
 ## Warning
 
