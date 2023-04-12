@@ -26,7 +26,8 @@
 - Fix possibly missing data files:
    - If '/PReloaded/Client/data/base.zip' is missing or it's size in unusually small, navigate to it and download separately from here: https://github.com/Sasabmeg/FOnline-BraveNewWorld/blob/dev/PReloaded/Client/data/base.zip
    - The fallout.dat file will be missing due to copyright concern, so that file you will need to use from Reloaded: S2 ( https://forum.fonline-reloaded.net/index.php?topic=9569.0 ) or other version of FONline otherwise client will not start. Just copy them to '\Preloaded\Client\' folder.
-- Navigate to the cloned version in your git bash window and issue a 'git status' command to check the status, in this case if the above worked: 
+- Navigate to the cloned version in your git bash window and issue a 'git status' command to check the status, in this case if the above worked:
+ 
 ![image](https://user-images.githubusercontent.com/12457978/231440266-8f721068-e601-4fe8-9adc-de84b3677cc3.png)
 
 
