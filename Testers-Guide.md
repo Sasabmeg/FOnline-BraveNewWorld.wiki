@@ -4,6 +4,7 @@
 - **Installing Git / SourceTree**
 - **Setting up git repo**
 - **Pulling fresh version from dev**
+- **Starting the server and client**
 
 ## Fair Warning
 
@@ -34,7 +35,9 @@
 - Next is try 'git pull', by default this should say 'Already up to date', but once there are new changes, it should download them and add them to your version.
 - Most stuff that is user local settings should be ignored by git, in case some files are not, don't be alarmed that you have changes as a tester, you can just discard them before new pulls. Unless of course you made changes on purpose and want to commit them, or make a pull request later. But for testing only pulling fresh is required.
 
+## Starting the server and client
 
+- This should be covered on fodev.net in the Basic Tutorials by me: https://fodev.net/forum/index.php/topic,29789.msg260841.html#msg260841 but what you need to do is start the server, wait for it to finish starting, then run client, make new character and start testing.
 
 
 Fallout Classic Online - Brave New World by Sasabmeg/Slowhand
