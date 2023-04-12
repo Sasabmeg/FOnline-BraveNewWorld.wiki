@@ -38,6 +38,8 @@
 - Pulling fresh versions and overlooking changes via SourceTree:
    - You should add the repo in SourceTree on the top tab '+' icon: 
 ![image](https://user-images.githubusercontent.com/12457978/231443990-eb7f1d5b-aeb4-4611-9bb3-cb4256190c3a.png)
+   - Note: check the small letters under the folder that says this is a git repo before adding it
+   - Look around, use F5 to refresh if it doesn't auto refresh, should be trivial from here.
 
 
 ## Starting the server and client
