@@ -18,9 +18,18 @@
 ## Setting up git repo
 
 - You usually set up a git repo either by using 'git init' or 'git clone' commands.
-- Easiest and fastest way is to download the source as 'zip', then open git bash at it's location and use 'git init'
-![image](https://user-images.githubusercontent.com/12457978/231430764-17fdee79-d857-4cec-95eb-9f5109b3c4c4.png)
-![image](https://user-images.githubusercontent.com/12457978/231432526-086c55f4-22b7-4d6f-9757-7bcf431764bc.png)
+- Go to the source and copy the SSH link to be ready to clone
+![image](https://user-images.githubusercontent.com/12457978/231434272-914dc007-b7b5-4467-ba96-39cd2860ec0d.png)
+- Open 'git bash' with right click in TotalCommander
+![image](https://user-images.githubusercontent.com/12457978/231433848-3eb50716-9f23-4a67-a5ec-f323b5378279.png)
+- Issue 'git clone git@github.com:Sasabmeg/FOnline-BraveNewWorld.git' command there 
+- Fix possibly missing data files:
+   - If '/PReloaded/Client/data/base.zip' is missing or it's size in unusually small, navigate to it and download separately from here: https://github.com/Sasabmeg/FOnline-BraveNewWorld/blob/dev/PReloaded/Client/data/base.zip
+   - The fallout.dat file will be missing due to copyright concern, so that file you will need to use from Reloaded: S2 ( https://forum.fonline-reloaded.net/index.php?topic=9569.0 ) or other version of FONline otherwise client will not start. Just copy them to '\Preloaded\Client\' folder.
+- Navigate to the cloned version in your git bash window and issue a 'git status' command to check the status, in this case if the above worked: 
+![image](https://user-images.githubusercontent.com/12457978/231440266-8f721068-e601-4fe8-9adc-de84b3677cc3.png)
+
+
 
 
 Fallout Classic Online - Brave New World by Sasabmeg/Slowhand
