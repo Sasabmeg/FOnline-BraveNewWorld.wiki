@@ -5,6 +5,7 @@
 - **Setting up git repo**
 - **Pulling fresh version from dev**
 - **Starting the server and client**
+- **Make GitHub account to be able to comment to issues or start new ones**
 
 ## Fair Warning
 
@@ -15,6 +16,8 @@
 - Download at https://git-scm.com/download/win - latest common installer, no need for portable etc. Choose windows installer so it sets windows up, and enable most options, except experimental ones. The result should be that you can 'right click popup menu' in totalcommander -> 'git bash here' / 'git gui here' on the folder to open a git console.
 - It is important to be able to use the git console, it supports most unix/linux commands, windows bash commands but whenever you use git, you will prefix your command with 'git'
 - Download SourceTree at https://www.sourcetreeapp.com - simply use windows version, it's straightforward to use, once you have your git folder with code inside, you can just add a new repo on top bar, navigate to folder, it should tell you that this folder is a git folder and accept. 
+- If you set up git for the first time, it may ask you for a user name and e-mail that it will use as your signature. This procedure might change from time to time, best is look at a quick git guide to set that up, like: https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup
+   - I suggest to use Notepad++ as your editor, but note that I never have to use it, as I type commit messages into the command or use graphical interface.
 
 ## Setting up git repo
 
@@ -46,6 +49,9 @@
 
 - This should be covered on fodev.net in the Basic Tutorials by me at https://fodev.net/forum/index.php/topic,29789.msg260841.html#msg260841 , but what you need to do is skill the download part as this was covered with instructions above, just start the server, wait for it to finish starting, then run client, make new character and start testing. You might need to allow the server in the Windows Firewall/Defender when it pops up.
 
+## Make GitHub account to be able to comment to issues or start new ones
+
+- Join github at https://github.com/join 
 
 ***
 
