@@ -9,7 +9,7 @@
 
 ## Fair Warning
 
-- Learning git, while very beneficial, it's not easy and takes up quite some time. You will need a lot of patience in the first few years and it will drive you crazy for sure - but on the bright side, since you bother with FOnline anyways, going batshit crazy from different things should have diminishing returns ;)
+- Learning git, while very beneficial, it's not easy and takes up quite some time. You will need a lot of patience in the first few years and it will drive you crazy for sure - but on the bright side, since you already bother with FOnline, going batshit crazy from different things should have diminishing returns ;)
 
 ## Installing Git / SourceTree
 
