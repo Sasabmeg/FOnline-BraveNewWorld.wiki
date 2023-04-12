@@ -19,5 +19,7 @@
 
 - You usually set up a git repo either by using 'git init' or 'git clone' commands.
 - Easiest and fastest way is to download the source as 'zip', then open git bash at it's location and use 'git init'
+![image](https://user-images.githubusercontent.com/12457978/231430764-17fdee79-d857-4cec-95eb-9f5109b3c4c4.png)
+
 
 Fallout Classic Online - Brave New World by Sasabmeg/Slowhand
