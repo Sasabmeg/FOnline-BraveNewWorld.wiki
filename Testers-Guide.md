@@ -37,7 +37,9 @@
 
 ## Starting the server and client
 
-- This should be covered on fodev.net in the Basic Tutorials by me: https://fodev.net/forum/index.php/topic,29789.msg260841.html#msg260841 but what you need to do is start the server, wait for it to finish starting, then run client, make new character and start testing.
+- This should be covered on fodev.net in the Basic Tutorials by me at https://fodev.net/forum/index.php/topic,29789.msg260841.html#msg260841 , but what you need to do is start the server, wait for it to finish starting, then run client, make new character and start testing.
 
+
+***
 
 Fallout Classic Online - Brave New World by Sasabmeg/Slowhand
