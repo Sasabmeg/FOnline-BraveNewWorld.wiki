@@ -1,0 +1,9 @@
+# Coding Pitfalls related to project
+
+## Worldeditor
+
+- WorldEditor can bug out and save position off screen, in that case you can edit the config where it saves it's last window locations.
+
+## FOQUEST.MSG / Pip-Boy
+
+- Since revision 4.12 adding CR LF instead of just LF at line endings can bug certain code parts. Last time I had issue with was in FOQUEST.MSG, one CR before an entry made that variable part bugged and it's hard to spot.
