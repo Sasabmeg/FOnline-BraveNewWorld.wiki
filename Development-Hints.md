@@ -1,6 +1,6 @@
 # Coding Pitfalls related to project
 
-## Worldeditor
+## WorldEditor
 
 - WorldEditor can bug out and save position off screen, in that case you can edit the config where it saves it's last window locations.
 
@@ -10,6 +10,8 @@
 - Variable can have a maximum value, it will cap the value and can quest progress errors which is hard to detect. If variable marked as quest, setting 0 will not remove maximum cap, so set to 99.
 
 ## Dialogs
+
+- Don't forget to add new dialogs to dialogs.cfg and run the WorldEditor and generate dialogs again.
 
 ## Scripts
 
