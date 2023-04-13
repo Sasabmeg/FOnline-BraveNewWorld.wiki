@@ -8,3 +8,10 @@
 
 - Since revision 4.12 adding CR LF instead of just LF at line endings can bug certain code parts. Last time I had issue with was in FOQUEST.MSG, one CR before an entry made that variable part bugged and it's hard to spot.
 - Variable can have a maximum value, it will cap the value and can quest progress errors which is hard to detect. If variable marked as quest, setting 0 will not remove maximum cap, so set to 99.
+
+## Dialogs
+
+## Scripts
+
+- When adding script to a scenery the parameters may not match depending on the scenery parameter count shown in mapper. For example at billboards at NCR I had to remove extra parameters on already present billboards to match signature.
+
