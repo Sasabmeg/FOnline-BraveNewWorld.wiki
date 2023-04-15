@@ -7,6 +7,8 @@ Here is a list of available quests in **FOClassic: Brave New World**.<br>
 <br>
 Quest variable/pip-boy data can be found at `\Server\text\engl\FOQUEST.MSG`<br>
 <br>
+Original 2238 quest list: https://fo2238.fodev.net/wiki/Quests#The_Hub_quests
+<br>
 ## Broken Hills<br>
 |    | Quest                     | Start       | Variable                         | Source  |
 | -- | ------------------------- | ----------- | -------------------------------- | ------- |
