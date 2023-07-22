@@ -17,3 +17,7 @@
 
 - When adding script to a scenery the parameters may not match depending on the scenery parameter count shown in mapper. For example at billboards at NCR I had to remove extra parameters on already present billboards to match signature.
 
+## New location or map object
+
+- When adding new location to world, either the worldsaves need to be deleted in order to refresh or the GM command "createlocation (location pid) -legit" (Rado) needs to be used.
+- When adding new map objects or changing ones, the map needs to be refreshed with ~regenmap, which will cause all NPC's to freeze so and airstrike and reviveall might also be needed.
